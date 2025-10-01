@@ -61,12 +61,12 @@ char rotation(int key, char plaintext[])
     {
         if (isupper(plaintext[i]))
         {
-            // Use ASCII table to see how this works. Ex. A(65) - 65 = 0, 0 + 3(key) = 3, 3 % 26 = 3, 3 + 65 = 68, 68 = D on ASCII table
+            // Utilized ASCII table. Ex. A(65) - 65 = 0, 0 + 3(key) = 3, 3 % 26 = 3, 3 + 65 = 68, 68 = D on ASCII table
             plaintext[i] = ((plaintext[i] - 65 + key) % 26) + 65;
         }
         else if (islower(plaintext[i]))
         {
-            // Use ASCII table to see how this works. Ex. b(98) - 97 = 1, 1 + 3(key) = 4, 4 % 26 = 4, 4 + 97 = 101, 101 = e on ASCII table
+            // Utilized ASCII table. Ex. b(98) - 97 = 1, 1 + 3(key) = 4, 4 % 26 = 4, 4 + 97 = 101, 101 = e on ASCII table
             plaintext[i] = ((plaintext[i] - 97 + key) % 26) + 97; 
         }
     }
